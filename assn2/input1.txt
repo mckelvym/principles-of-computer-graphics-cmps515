@@ -1,0 +1,9 @@
+#Class    	: CMPS515
+#Assignment	: 2
+#Name & CLID	: Mark McKelvy (jmm0468)
+#
+#Sample input file for camera pose. A comment is any line that starts
+#with '#'.
+#
+IDENT		
+LOOKAT		3	3	3	-1	-1	-1

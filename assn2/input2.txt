@@ -1,0 +1,17 @@
+#Class    	: CMPS515
+#Assignment	: 2
+#Name & CLID	: Mark McKelvy (jmm0468)
+#
+#Sample input file for cylinder pose. Comment/uncomment for various
+#effects. A comment is any line that starts with '#'.
+#
+#TRANSLATE	-1	0	0
+TRANSLATE	1	0.5	0.5
+#TRANSLATE	0	1	0
+#TRANSLATE	2	-1	1
+#ROT_3ANGLE	0.7854	1.5708	0.17453
+#ROT_AA		1.5708	.33	.33	.33
+#ROT_AA		1.5708	0	0	1
+ROT_QUAT	0.9239	0	-0.3827	0
+ROT_QUAT	0.9239	-0.3827	0	0
+
